@@ -14,7 +14,7 @@ struct ContentView: View {
                 .resizable()
                 .scaledToFit()
                 .foregroundStyle(.tint)
-            Text("Hello, world!")
+            Text("Run")
         }
         .padding()
     }
