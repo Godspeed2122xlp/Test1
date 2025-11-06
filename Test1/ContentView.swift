@@ -10,8 +10,9 @@ import SwiftUI
 struct ContentView: View {
     var body: some View {
         VStack {
-            Image(systemName: "cat")
-                
+            Image(systemName: "cat.fill")
+                .resizable()
+                .scaledToFit()
                 .foregroundStyle(.tint)
             Text("Hello, world!")
         }
